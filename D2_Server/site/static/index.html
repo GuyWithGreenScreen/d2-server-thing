@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dih2 Server - I AM mad about ts</title>
+    <style>
+
+        body {
+            background-color: rgb(4, 31, 56);
+            color: rgb(170, 244, 255);
+        }
+
+        textarea {
+            background-color: rgb(4, 31, 56);
+            color: rgb(170, 244, 255);
+            font-weight: bolder;
+        }
+
+        .flex-container {
+            display: flex;
+        }
+ 
+        .flex-item {
+            flex: 1;
+            border: 1px solid black;
+            padding: 10px;
+            min-height:95vh;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item" style="max-width: fit-content;">
+            <form>
+                <h3>Create File</h3>
+                <input type="text" style="background-color: rgb(53, 84, 112); color: rgb(218, 214, 253);font-weight:bold" name="nFile" required>
+                <br>
+                <input type="submit" style="background-color: rgb(13, 61, 107); color: rgb(182, 236, 245);font-weight:bold" name="cFile" value="Create File">
+            </form>
+            <hr style="margin-top: 2vh; margin-bottom: 2vh; color:rgb(69, 75, 144);">
+            <form>
+
+                <label>
+                    Select File:
+                    <select name="file" id="file_select" required>
+                    </select>
+                </label>
+                <br>
+                <br>
+                <label>Edit File?</label>
+                <input type="checkbox" name="edit" value="editF" required>
+                <br>
+                <h3>Input Text</h3>
+                <textarea>
+                </textarea>
+                <br>
+                <input type="submit" style="background-color: rgb(13, 61, 107); color: rgb(182, 236, 245);font-weight:bold" name="eFile" value="Edit File">
+
+            </form>
+
+        </div>
+        <div class="flex-item">
+            lol
+        </div>
+    </div>
+
+</body>
+</html>
