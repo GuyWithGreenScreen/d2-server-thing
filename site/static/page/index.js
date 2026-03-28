@@ -19,6 +19,10 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     file_selector.addEventListener("input", updateFileText);
 
+    const imgZoom = document.getElementById("imgZoom");
+    
+    imgZoom.addEventListener("input", changeZoom);
+
 
     const editForm = document.getElementById("editFileForm");
 
@@ -27,6 +31,12 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     //init();
 });
+
+function changeZoom(event) {
+    const img = document.getElementById("imageSVG");
+    img.style.maxWidth = event.target.value + "vh";
+
+}
 
 async function handleCreate(event) {
     event.preventDefault();

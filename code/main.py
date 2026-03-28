@@ -163,6 +163,7 @@ class ResponseData(BaseModel):
 def api(data: RequestData):
     api_lock.acquire()
     try:
+        global error
         error = None
         
         jsonify = {"request": data.request, "dat": data.dat}
