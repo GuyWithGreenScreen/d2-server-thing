@@ -7,7 +7,7 @@
 ```
 {
     "request": "getFiles",
-    "dat": null
+    "dat": {}
 }
 ```
 
@@ -32,7 +32,9 @@
 ```
 {
     "request": "getFile",
-    "dat": "name.d2"
+    "dat": {
+        "dat": "name.d2"
+        }
 }
 ```
 
@@ -69,7 +71,7 @@
 {
     "response": "accept" / "deny",
     "error": null / "X",
-    "dat": null
+    "dat": {}
 }
 ```
 
@@ -79,8 +81,10 @@
 
 ```
 {
-    "request": "editFile",
-    "dat": "fileName"
+    "request": "createFile",
+    "dat": {
+        "dat": "fileName"
+        }
 }
 ```
 
@@ -90,6 +94,6 @@
 {
     "response": "accept" / "deny",
     "error": null / "X",
-    "dat": null
+    "dat": {}
 }
 ```

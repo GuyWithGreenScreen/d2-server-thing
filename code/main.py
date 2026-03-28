@@ -22,8 +22,13 @@ def _err() -> str:
     error = None
     return err
 
+
 def getFiles() -> list[str]:
-    return os.listdir(FILES_DIR)
+    output: list[str] = []
+    for item in os.listdir(FILES_DIR):
+        if (item[-2:] == "d2"):
+            output.append(item)
+    return output
 
 def getFile(name: str) -> dict[str, str]:
     if name in os.listdir(FILES_DIR) and len(name)>2 and name[-2:] == "d2":
@@ -39,6 +44,7 @@ def editFile(fileName: str, fileContents: str) -> None:
     if fileName in os.listdir(FILES_DIR):
         if len(fileContents) > 0:
             open(FILES_DIR+fileName, "w").write(fileContents)
+            subprocess.run(["./../../bin/d2", f"../files/{fileName}"])
         else:
             callError("editFile: File Contents Blank")
     else:
@@ -141,6 +147,8 @@ api_lock = Lock()
 app = FastAPI()
 
 app.mount("/static", StaticFiles(directory="../site/static"), name="static")
+
+app.mount("/files", StaticFiles(directory="../files"), name="files")
 
 class RequestData(BaseModel):
     request: str

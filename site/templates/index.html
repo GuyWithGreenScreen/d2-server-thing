@@ -27,20 +27,25 @@
             padding: 10px;
             min-height:95vh;
         }
+        img {
+            display: block;
+            margin: auto;
+        }
 
     </style>
+    <script type="module" src="../static/page/index.js"></script>
 </head>
 <body>
     <div class="flex-container">
         <div class="flex-item" style="max-width: fit-content;">
-            <form>
+            <form id="createFileForm">
                 <h3>Create File</h3>
-                <input type="text" style="background-color: rgb(53, 84, 112); color: rgb(218, 214, 253);font-weight:bold" name="nFile" required>
+                <input type="text" style="background-color: rgb(53, 84, 112); color: rgb(218, 214, 253);font-weight:bold" name="nFile" id="nFile" required>
                 <br>
                 <input type="submit" style="background-color: rgb(13, 61, 107); color: rgb(182, 236, 245);font-weight:bold" name="cFile" value="Create File">
             </form>
             <hr style="margin-top: 2vh; margin-bottom: 2vh; color:rgb(69, 75, 144);">
-            <form>
+            <form id="editFileForm">
 
                 <label>
                     Select File:
@@ -53,7 +58,7 @@
                 <input type="checkbox" name="edit" value="editF" required>
                 <br>
                 <h3>Input Text</h3>
-                <textarea>
+                <textarea id="textEditArea">
                 </textarea>
                 <br>
                 <input type="submit" style="background-color: rgb(13, 61, 107); color: rgb(182, 236, 245);font-weight:bold" name="eFile" value="Edit File">
@@ -62,7 +67,7 @@
 
         </div>
         <div class="flex-item">
-            lol
+            <img style="max-height: 90vh;" id="imageSVG" src="../../files/test.svg">
         </div>
     </div>
 
